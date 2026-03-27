@@ -18,4 +18,19 @@ public class Product {
     }
     //기능
 
+    public int getStock() {
+        return stock;
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public int getPrice() {
+        return price;
+    }
+
+    public String getItem() {
+        return item;
+    }
 }

@@ -22,7 +22,7 @@ public class App {
         for (int i = 0; i < products.size(); i++) {
             Product p = products.get(i);
 
-            System.out.printf("%d. %-15s | %,d원 | %s\n", i + 1, p.item, p.price, p.description);
+            System.out.printf("%d. %-15s | %,d원 | %s\n", i + 1, p.getItem(), p.getPrice(), p.getDescription());
         }
         System.out.println("0. 종료             | 프로그램 종료");
         System.out.println("번호를 입력해주세요. (0 입력시 종료)");
